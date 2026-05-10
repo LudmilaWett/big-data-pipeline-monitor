@@ -1,0 +1,162 @@
+body {
+  margin: 0;
+  background: #FFFFFF;
+  overflow-x: hidden;
+}
+
+.app {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+  font-size: 60px;
+  font-weight: 600;
+  text-align: center;
+  color: #1F2937;
+  margin-bottom: 40px;
+  line-height: 1.2;
+}
+
+h2 {
+  text-align: center;
+  color: #1F2937;
+  margin: 0 0 24px 0;
+}
+
+.section {
+  background: #F3F6FA;
+  padding: 36px 48px;
+  margin-bottom: 36px;
+  border: none;
+  box-shadow: none;
+}
+
+.section-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dashboard-card {
+  background: #F8FAFC;
+  color: #1F2937;
+  border-radius: 18px;
+  padding: 28px;
+  max-width: 1200px;
+  margin: 0 auto 36px auto;
+  box-shadow: 0 8px 24px #00000014;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.dashboard-item {
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dashboard-label {
+  color: #6B7280;
+}
+
+.dashboard-value {
+  color: #242936;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+
+table {
+  width: 100%;
+  min-width: 900px;
+  border-collapse: collapse;
+  background: #FFFFFF;
+  color: #1F2937;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px #00000012;
+}
+
+th {
+  background: #88e0ec;
+  color: #130d0d;
+  padding: 14px;
+  text-align: center;
+}
+
+td {
+  padding: 14px;
+  border-bottom: 1px solid #1a4a53;
+  text-align: center;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+.table-detail-wrapper table {
+  width: 100%;
+  min-width: unset;
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+}
+
+.table-detail-wrapper th {
+  background: #b4b8be;
+  color: #373839;
+}
+
+.table-detail-wrapper td {
+  background: #F3F6FA;
+  color: #111827;
+}
+
+.table-detail-wrapper td,
+.table-detail-wrapper th {
+  border: 1px solid #D1D5DB;
+}
+
+button {
+  border: none;
+  padding: 8px 12px;
+  margin: 4px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-run {
+  background: #164e29;
+  color: #f5f8f6;
+}
+
+.btn-detail {
+  background: #888a8d;
+  color: #212531;
+}
+
+.btn-success {
+  background: #DCFCE7;
+  color: #15803D;
+}
+
+.btn-failed {
+  background: #FEE2E2;
+  color: #B91C1C;
+}
